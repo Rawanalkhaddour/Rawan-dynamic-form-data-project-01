@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form data</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>User Registration</h2>
+
+<form id="myForm">
+    <input type="text" name="name" placeholder="Name" required>
+    
+    <input type="email" name="email" placeholder="Email" required>
+    
+    <input type="number" name="age" placeholder="Age">
+
+    <div>
+        Gender:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+    </div>
+
+    <select name="course">
+        <option value="">Select Course</option>
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JS">JavaScript</option>
+    </select>
+
+    <button type="submit">Submit</button>
+</form>
+
+
+<h3>Users List</h3>
+<div id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
